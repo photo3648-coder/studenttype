@@ -1,0 +1,192 @@
+/* style.css */
+
+/* Общие стили */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #fffde7, #fff9c4);
+  color: #333;
+}
+
+.app {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fffde7;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+  border-radius: 20px;
+  animation: popin 0.6s ease;
+  transition: transform 0.3s ease;
+}
+
+.app:hover {
+  transform: translateY(-4px);
+}
+
+/* Заголовки */
+header h1 {
+  font-size: 2.2rem;
+  color: #d4a017;
+  margin-bottom: 10px;
+  text-align: center;
+  text-shadow: 2px 2px #fff9c4;
+}
+
+.badge {
+  background: #ffd700;
+  color: #000;
+  padding: 6px 14px;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  box-shadow: 0 0 10px rgba(255,215,0,0.7);
+}
+
+.help {
+  font-size: 0.95rem;
+  color: #555;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Прогресс */
+.progress {
+  background: #ffeaa7;
+  height: 16px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 20px 0;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.1);
+}
+
+.progress .bar {
+  background: linear-gradient(90deg,#ffd700,#ffeb3b,#ffd700);
+  width: 0%;
+  height: 100%;
+  transition: width 0.6s ease;
+  border-radius: 8px;
+}
+
+/* Вопросы */
+.q-index {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 8px;
+  text-align: right;
+}
+
+.q-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #b58900;
+  text-shadow: 1px 1px #fff8b0;
+}
+
+.q-sub {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+/* Кнопки выбора */
+.choices button {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  margin: 10px 0;
+  font-size: 1.1rem;
+  background: #fff;
+  border: 2px solid #ffd700;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.choices button:hover {
+  background: #fff8d5;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.choices button.selected {
+  background: #ffe066;
+  box-shadow: 0 0 14px rgba(255,215,0,0.8);
+  transform: scale(1.03);
+  animation: bounce 0.4s;
+}
+
+/* Навигация */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.btn {
+  padding: 14px 24px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  background: #ffd700;
+  border: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+.btn:hover {
+  background: #ffeb3b;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 7px 16px rgba(0,0,0,0.2);
+}
+
+/* Результаты */
+.result {
+  display: none;
+  text-align: center;
+  animation: fadein 0.8s ease;
+}
+
+.result.visible {
+  display: block;
+}
+
+#rtags {
+  margin-top: 16px;
+  font-size: 1.05rem;
+  color: #444;
+}
+
+.tips {
+  margin-top: 22px;
+  padding: 18px;
+  background: #fff8d5;
+  border-radius: 14px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+  text-align: left;
+  line-height: 1.6;
+  font-size: 0.97rem;
+}
+
+.tips h3 {
+  margin-top: 0;
+  color: #b58900;
+}
+
+/* Анимации */
+@keyframes fadein {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popin {
+  0% { transform: scale(0.9); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes bounce {
+  0% { transform: scale(0.95); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1.03); }
+}
